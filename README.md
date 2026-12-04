@@ -27,6 +27,9 @@ This project focuses on analyzing manufacturing data to understand production pe
 The complete project files, including dashboards, workbooks, and analysis materials, will be available through the Google Drive link below.
 
 **Google Drive Link:(https://drive.google.com/drive/folders/1rDFbW_-6yGpe2mCPoiVQZqVtYAQ6l8Kg?usp=sharing)
+### Excel Dashboard
+
+[Download Manufacturing Excel Dashboard](https://drive.google.com/uc?export=download&id=131nXqXWTW0YNTsmAhMq_v96CXPnX98G4)
 
 ## Project Goal
 To transform manufacturing data into meaningful insights that help understand production performance and improve operational decision-making.
